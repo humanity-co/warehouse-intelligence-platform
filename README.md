@@ -31,4 +31,4 @@ The frontend management dashboard and database synchronization service for the W
 ---
 
 ## License
-This project is proprietary and confidential. Property of Humanity Co.
+This project is proprietary and confidential. 
