@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;500;700;900&family=JetBrains+Mono:wght@100;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nexus-obsidian: #020205;
+  --nexus-card: rgba(10, 10, 20, 0.4);
+  --nexus-blue: #00e5ff;
+  --nexus-purple: #7000ff;
+  --nexus-green: #00ffaa;
+  --nexus-red: #ff0044;
+  --nexus-border: rgba(255, 255, 255, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  cursor: crosshair !important; /* Industrial precise cursor */
+}
+
+body {
+  background-color: var(--nexus-obsidian);
+  color: #e2e8f0;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -0.02em;
+  overflow-x: hidden;
+}
+
+/* Nexus Glassmorphism 3.0 */
+.nexus-glass {
+  background: var(--nexus-card);
+  backdrop-filter: blur(25px) saturate(200%);
+  -webkit-backdrop-filter: blur(25px) saturate(200%);
+  border: 1px solid var(--nexus-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.nexus-card-premium {
+  position: relative;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.nexus-card-premium::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--nexus-blue), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.nexus-card-premium:hover::before {
+  transform: translateX(100%);
+}
+
+.nexus-card-premium:hover {
+  border-color: rgba(0, 229, 255, 0.2);
+  box-shadow: 0 0 40px rgba(0, 229, 255, 0.05);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Aerospace Typography */
+.text-nexus-header {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+  background: linear-gradient(to bottom, #fff 0%, #aaa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.font-mono-nexus {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cyber Gradients */
+.bg-nexus-gradient {
+  background: radial-gradient(circle at 0% 0%, rgba(0, 229, 255, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 100% 100%, rgba(112, 0, 255, 0.1) 0%, transparent 50%);
+}
+
+/* Animations */
+@keyframes neon-pulse {
+  0%, 100% { opacity: 0.8; box-shadow: 0 0 10px var(--nexus-blue); }
+  50% { opacity: 1; box-shadow: 0 0 20px var(--nexus-blue); }
+}
+
+.animate-neon {
+  animation: neon-pulse 2s infinite ease-in-out;
+}
+
+/* Hide scrollbars but keep functionality */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

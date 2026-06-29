@@ -1,0 +1,4382 @@
+[
+  {
+    "timestamp": 1773919979.254048,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0d84bbc3",
+      "customer_id": "CUST-135",
+      "items": [
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 1,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254051,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-e050eaa7",
+      "customer_id": "CUST-494",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 2,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 3,
+          "unit_price": 267.9246571042528
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.2540538,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4fe85ea5",
+      "customer_id": "CUST-239",
+      "items": [
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 1,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 1,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254057,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-55910aa6",
+      "customer_id": "CUST-862",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 3,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 1,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.25406,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c676467e",
+      "customer_id": "CUST-477",
+      "items": [
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 1,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 2,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 1,
+          "unit_price": 267.9246571042528
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.2540631,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-28ea216d",
+      "customer_id": "CUST-671",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 2,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 2,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 1,
+          "unit_price": 487.012305278634
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 1,
+          "unit_price": 592.9548635078506
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254066,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-bdaf95c9",
+      "customer_id": "CUST-860",
+      "items": [
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 3,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 1,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 3,
+          "unit_price": 592.9548635078506
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 1,
+          "unit_price": 56.29900266946785
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254069,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-12556a27",
+      "customer_id": "CUST-870",
+      "items": [
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 3,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 2,
+          "unit_price": 189.9794221282218
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254072,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-ca957f24",
+      "customer_id": "CUST-235",
+      "items": [
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 3,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 1,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.2540789,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c609481a",
+      "customer_id": "CUST-156",
+      "items": [
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 2,
+          "unit_price": 189.9794221282218
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 3,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 3,
+          "unit_price": 598.1891219736519
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254081,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-574bdea3",
+      "customer_id": "CUST-711",
+      "items": [
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254084,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-3d481b7b",
+      "customer_id": "CUST-696",
+      "items": [
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 2,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 1,
+          "unit_price": 399.80736533030455
+        },
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 2,
+          "unit_price": 189.9794221282218
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T20:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919979.254105,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-8",
+      "vibration": 0.23882943453942249,
+      "battery": 92
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.29503,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5bcb00c2",
+      "customer_id": "CUST-766",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 3,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 2,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 2,
+          "unit_price": 56.29900266946785
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 3,
+          "unit_price": 219.99592250728267
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2950861,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-1454ee54",
+      "customer_id": "CUST-690",
+      "items": [
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 3,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 3,
+          "unit_price": 195.99337470778315
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295088,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-afda7222",
+      "customer_id": "CUST-682",
+      "items": [
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 2,
+          "unit_price": 195.99337470778315
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 2,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 2,
+          "unit_price": 263.3911658519481
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295089,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4c3e339a",
+      "customer_id": "CUST-531",
+      "items": [
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 1,
+          "unit_price": 177.0013143431918
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.29509,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7cf14efc",
+      "customer_id": "CUST-46",
+      "items": [
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 3,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 3,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 2,
+          "unit_price": 592.9548635078506
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 1,
+          "unit_price": 501.0435496466735
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295091,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-cc1899b4",
+      "customer_id": "CUST-866",
+      "items": [
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 3,
+          "unit_price": 568.7350340625878
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 1,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 1,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 2,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 2,
+          "unit_price": 598.1891219736519
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2950919,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-375b3725",
+      "customer_id": "CUST-43",
+      "items": [
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 1,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 3,
+          "unit_price": 312.83551372573686
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 1,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 1,
+          "unit_price": 568.7350340625878
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295093,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-d0e937f8",
+      "customer_id": "CUST-601",
+      "items": [
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 1,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 1,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 3,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 3,
+          "unit_price": 480.2005039251384
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295094,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4050049b",
+      "customer_id": "CUST-963",
+      "items": [
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 1,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1020",
+          "quantity": 2,
+          "unit_price": 439.1013456452469
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 2,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 2,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 1,
+          "unit_price": 102.06215326614333
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295095,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-d4dca45c",
+      "customer_id": "CUST-755",
+      "items": [
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 2,
+          "unit_price": 399.80736533030455
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2950962,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c9b3e848",
+      "customer_id": "CUST-634",
+      "items": [
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 3,
+          "unit_price": 189.9794221282218
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 1,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 3,
+          "unit_price": 436.23139874185324
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295097,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-bb929e4b",
+      "customer_id": "CUST-826",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 3,
+          "unit_price": 263.3911658519481
+        },
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 3,
+          "unit_price": 263.3911658519481
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295098,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a67cc1a5",
+      "customer_id": "CUST-944",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 1,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 2,
+          "unit_price": 232.25210310441906
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2950988,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-f76f0ab6",
+      "customer_id": "CUST-972",
+      "items": [
+        {
+          "sku_id": "SKU-1010",
+          "quantity": 1,
+          "unit_price": 310.9662559444954
+        },
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 2,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 2,
+          "unit_price": 56.29900266946785
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2951,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0d1413ec",
+      "customer_id": "CUST-347",
+      "items": [
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 3,
+          "unit_price": 263.3911658519481
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 1,
+          "unit_price": 494.64819106322665
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295101,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-775add31",
+      "customer_id": "CUST-542",
+      "items": [
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 2,
+          "unit_price": 332.59721156586744
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 2,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 3,
+          "unit_price": 138.11319799391103
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295102,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6b4d0d03",
+      "customer_id": "CUST-632",
+      "items": [
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 3,
+          "unit_price": 169.02127129280356
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295103,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-568a27f5",
+      "customer_id": "CUST-317",
+      "items": [
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 3,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 1,
+          "unit_price": 573.036007943129
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295104,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4bdd4a75",
+      "customer_id": "CUST-453",
+      "items": [
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 1,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 2,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 2,
+          "unit_price": 501.0435496466735
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295105,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-149e8c36",
+      "customer_id": "CUST-721",
+      "items": [
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 2,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 3,
+          "unit_price": 399.80736533030455
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295106,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6781021d",
+      "customer_id": "CUST-820",
+      "items": [
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 3,
+          "unit_price": 73.87014957825991
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2951071,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0666813e",
+      "customer_id": "CUST-265",
+      "items": [
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 2,
+          "unit_price": 479.0449940794856
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295108,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a1881fff",
+      "customer_id": "CUST-471",
+      "items": [
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 1,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 2,
+          "unit_price": 487.012305278634
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.295112,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6b5d361b",
+      "customer_id": "CUST-618",
+      "items": [
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 3,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 3,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T21:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919981.2951128,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-5",
+      "vibration": 0.38814297955035026,
+      "battery": 61
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0685902,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a40d7eb7",
+      "customer_id": "CUST-806",
+      "items": [
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 3,
+          "unit_price": 592.9548635078506
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686731,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0d7c518a",
+      "customer_id": "CUST-410",
+      "items": [
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 2,
+          "unit_price": 312.83551372573686
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068675,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0ad482aa",
+      "customer_id": "CUST-523",
+      "items": [
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686772,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-2aeae5f7",
+      "customer_id": "CUST-681",
+      "items": [
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 1,
+          "unit_price": 332.59721156586744
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 1,
+          "unit_price": 56.29900266946785
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068678,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-fc3bcd5c",
+      "customer_id": "CUST-842",
+      "items": [
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 3,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 3,
+          "unit_price": 178.51833611770516
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.06868,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5f5c1bc6",
+      "customer_id": "CUST-205",
+      "items": [
+        {
+          "sku_id": "SKU-1013",
+          "quantity": 1,
+          "unit_price": 173.54668582576662
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 3,
+          "unit_price": 598.1891219736519
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 3,
+          "unit_price": 79.18166071817537
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068681,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-b7face95",
+      "customer_id": "CUST-330",
+      "items": [
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 2,
+          "unit_price": 494.64819106322665
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068682,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-9591d526",
+      "customer_id": "CUST-706",
+      "items": [
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 2,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 2,
+          "unit_price": 480.2005039251384
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068684,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-eb07c808",
+      "customer_id": "CUST-230",
+      "items": [
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 2,
+          "unit_price": 195.99337470778315
+        },
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 2,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 1,
+          "unit_price": 102.06215326614333
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068685,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5be4eb2b",
+      "customer_id": "CUST-180",
+      "items": [
+        {
+          "sku_id": "SKU-1013",
+          "quantity": 3,
+          "unit_price": 173.54668582576662
+        },
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 3,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 3,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068686,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-e9227a6e",
+      "customer_id": "CUST-406",
+      "items": [
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 2,
+          "unit_price": 169.02127129280356
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686872,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-12983b44",
+      "customer_id": "CUST-74",
+      "items": [
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 3,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 2,
+          "unit_price": 162.63942969554162
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068688,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-991199a6",
+      "customer_id": "CUST-469",
+      "items": [
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 1,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686889,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-fda4ef05",
+      "customer_id": "CUST-476",
+      "items": [
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 1,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 3,
+          "unit_price": 177.0013143431918
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686898,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-f8e8497e",
+      "customer_id": "CUST-765",
+      "items": [
+        {
+          "sku_id": "SKU-1040",
+          "quantity": 1,
+          "unit_price": 460.68152750777233
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 2,
+          "unit_price": 102.06215326614333
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068691,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4bb19b78",
+      "customer_id": "CUST-59",
+      "items": [
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 2,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 3,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068692,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-772c125e",
+      "customer_id": "CUST-185",
+      "items": [
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 1,
+          "unit_price": 232.25210310441906
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 1,
+          "unit_price": 487.012305278634
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 1,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 3,
+          "unit_price": 102.06215326614333
+        },
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 1,
+          "unit_price": 232.25210310441906
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068693,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-e747dfc3",
+      "customer_id": "CUST-345",
+      "items": [
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 2,
+          "unit_price": 227.46384294732516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068696,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7ed9f2fc",
+      "customer_id": "CUST-184",
+      "items": [
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 2,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 3,
+          "unit_price": 568.7350340625878
+        },
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 3,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1040",
+          "quantity": 3,
+          "unit_price": 460.68152750777233
+        },
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 2,
+          "unit_price": 105.41373895354401
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.068697,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5a0cc6a4",
+      "customer_id": "CUST-587",
+      "items": [
+        {
+          "sku_id": "SKU-1020",
+          "quantity": 2,
+          "unit_price": 439.1013456452469
+        },
+        {
+          "sku_id": "SKU-1010",
+          "quantity": 3,
+          "unit_price": 310.9662559444954
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 1,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T22:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773919998.0686982,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-3",
+      "vibration": 0.49631920664104656,
+      "battery": 67
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6b7096fc",
+      "customer_id": "CUST-243",
+      "items": [
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 3,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 1,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 1,
+          "unit_price": 79.18166071817537
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080668,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a36ef3de",
+      "customer_id": "CUST-575",
+      "items": [
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 3,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 2,
+          "unit_price": 332.59721156586744
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806699,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-b86416d5",
+      "customer_id": "CUST-142",
+      "items": [
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 3,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080671,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4e33116d",
+      "customer_id": "CUST-699",
+      "items": [
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 2,
+          "unit_price": 138.11319799391103
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 2,
+          "unit_price": 79.18166071817537
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080672,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-fdd31d8f",
+      "customer_id": "CUST-498",
+      "items": [
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 3,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 1,
+          "unit_price": 598.1891219736519
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080673,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-474a4db7",
+      "customer_id": "CUST-194",
+      "items": [
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 1,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 1,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 2,
+          "unit_price": 505.54917976656577
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080674,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-143e0e99",
+      "customer_id": "CUST-390",
+      "items": [
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 1,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 1,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1007",
+          "quantity": 2,
+          "unit_price": 199.56158793450743
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 1,
+          "unit_price": 79.18166071817537
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806751,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-de621226",
+      "customer_id": "CUST-372",
+      "items": [
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 3,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 3,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 2,
+          "unit_price": 399.80736533030455
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 3,
+          "unit_price": 494.64819106322665
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080676,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0e90354d",
+      "customer_id": "CUST-326",
+      "items": [
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 2,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 1,
+          "unit_price": 573.036007943129
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 3,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 2,
+          "unit_price": 533.6327510598123
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080677,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-238c0b31",
+      "customer_id": "CUST-661",
+      "items": [
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 3,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 3,
+          "unit_price": 332.59721156586744
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 2,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 1,
+          "unit_price": 539.3248836218996
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080678,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6711b636",
+      "customer_id": "CUST-568",
+      "items": [
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080679,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a7bb675a",
+      "customer_id": "CUST-73",
+      "items": [
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 1,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 2,
+          "unit_price": 138.11319799391103
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.08068,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-bdaa1478",
+      "customer_id": "CUST-67",
+      "items": [
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 2,
+          "unit_price": 505.54917976656577
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 3,
+          "unit_price": 505.54917976656577
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 2,
+          "unit_price": 592.9548635078506
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806808,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6a4bb951",
+      "customer_id": "CUST-396",
+      "items": [
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 3,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 2,
+          "unit_price": 195.99337470778315
+        },
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 3,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080682,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-687ba063",
+      "customer_id": "CUST-580",
+      "items": [
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 1,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080683,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c75b45db",
+      "customer_id": "CUST-45",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 1,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 1,
+          "unit_price": 539.3248836218996
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080684,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-646a53df",
+      "customer_id": "CUST-671",
+      "items": [
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 3,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 3,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 2,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 2,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 1,
+          "unit_price": 573.036007943129
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806851,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-ed8eaf02",
+      "customer_id": "CUST-590",
+      "items": [
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 2,
+          "unit_price": 598.1891219736519
+        },
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 3,
+          "unit_price": 138.11319799391103
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080686,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-08eb0c62",
+      "customer_id": "CUST-571",
+      "items": [
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 2,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 1,
+          "unit_price": 195.99337470778315
+        },
+        {
+          "sku_id": "SKU-1010",
+          "quantity": 2,
+          "unit_price": 310.9662559444954
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 2,
+          "unit_price": 568.7350340625878
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080687,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5c72cfc2",
+      "customer_id": "CUST-563",
+      "items": [
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806882,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0e44d5a7",
+      "customer_id": "CUST-254",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 3,
+          "unit_price": 312.83551372573686
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080689,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6fccb824",
+      "customer_id": "CUST-793",
+      "items": [
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 2,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 2,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 2,
+          "unit_price": 105.41373895354401
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.08069,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-36ff4335",
+      "customer_id": "CUST-615",
+      "items": [
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 3,
+          "unit_price": 332.59721156586744
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 3,
+          "unit_price": 177.0013143431918
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.0806952,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5a351e68",
+      "customer_id": "CUST-252",
+      "items": [
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 3,
+          "unit_price": 505.54917976656577
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080697,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-ee4136bc",
+      "customer_id": "CUST-486",
+      "items": [
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080698,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-20bb6df2",
+      "customer_id": "CUST-898",
+      "items": [
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 3,
+          "unit_price": 227.46384294732516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080699,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-dfcf2062",
+      "customer_id": "CUST-315",
+      "items": [
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 1,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 1,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 1,
+          "unit_price": 487.012305278634
+        },
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 1,
+          "unit_price": 332.59721156586744
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 2,
+          "unit_price": 494.64819106322665
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-08T23:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920000.080699,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-7",
+      "vibration": 0.38066134043480715,
+      "battery": 85
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.09818,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-01b6d818",
+      "customer_id": "CUST-201",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 2,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 2,
+          "unit_price": 592.9548635078506
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 3,
+          "unit_price": 189.9794221282218
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.09825,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7f727d51",
+      "customer_id": "CUST-383",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 1,
+          "unit_price": 487.012305278634
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 2,
+          "unit_price": 216.88735728863804
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 1,
+          "unit_price": 162.63942969554162
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098253,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-64ddabc3",
+      "customer_id": "CUST-458",
+      "items": [
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 2,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.0982552,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-50a34ab6",
+      "customer_id": "CUST-142",
+      "items": [
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 1,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 1,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 3,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 3,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 3,
+          "unit_price": 263.3911658519481
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.0982568,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-15382d56",
+      "customer_id": "CUST-348",
+      "items": [
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 1,
+          "unit_price": 102.06215326614333
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098258,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a5fa3cdf",
+      "customer_id": "CUST-947",
+      "items": [
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 1,
+          "unit_price": 138.11319799391103
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 3,
+          "unit_price": 487.012305278634
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.09826,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-646eaa0b",
+      "customer_id": "CUST-892",
+      "items": [
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1041",
+          "quantity": 1,
+          "unit_price": 487.012305278634
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098262,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a7959a30",
+      "customer_id": "CUST-693",
+      "items": [
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 3,
+          "unit_price": 573.036007943129
+        },
+        {
+          "sku_id": "SKU-1040",
+          "quantity": 1,
+          "unit_price": 460.68152750777233
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098263,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-fdfc8981",
+      "customer_id": "CUST-373",
+      "items": [
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 2,
+          "unit_price": 480.2005039251384
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098264,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a0500c6d",
+      "customer_id": "CUST-604",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 3,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.0982661,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7cbefeb3",
+      "customer_id": "CUST-649",
+      "items": [
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 2,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 2,
+          "unit_price": 102.06215326614333
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 2,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 2,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1010",
+          "quantity": 3,
+          "unit_price": 310.9662559444954
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.0982678,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-17fb5c6f",
+      "customer_id": "CUST-582",
+      "items": [
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 2,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 2,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 3,
+          "unit_price": 103.18005869702277
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098269,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-bf278959",
+      "customer_id": "CUST-276",
+      "items": [
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 3,
+          "unit_price": 232.25210310441906
+        },
+        {
+          "sku_id": "SKU-1038",
+          "quantity": 2,
+          "unit_price": 340.51670320122867
+        },
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 2,
+          "unit_price": 332.59721156586744
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.09827,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4b44e34d",
+      "customer_id": "CUST-476",
+      "items": [
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 1,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 3,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 3,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 2,
+          "unit_price": 355.0891919653233
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098272,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-e5d040de",
+      "customer_id": "CUST-157",
+      "items": [
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 1,
+          "unit_price": 399.80736533030455
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 2,
+          "unit_price": 162.63942969554162
+        },
+        {
+          "sku_id": "SKU-1042",
+          "quantity": 3,
+          "unit_price": 363.82230811319045
+        },
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 1,
+          "unit_price": 232.25210310441906
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098273,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5d4a30dd",
+      "customer_id": "CUST-627",
+      "items": [
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 3,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1031",
+          "quantity": 2,
+          "unit_price": 195.99337470778315
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 3,
+          "unit_price": 592.9548635078506
+        },
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 2,
+          "unit_price": 189.9794221282218
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 1,
+          "unit_price": 501.0435496466735
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T00:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920002.098274,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-3",
+      "vibration": 0.7310190170617109,
+      "battery": 32
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.1636329,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0c2a9dd2",
+      "customer_id": "CUST-451",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 2,
+          "unit_price": 56.29900266946785
+        },
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 2,
+          "unit_price": 573.036007943129
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163743,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-b95a8741",
+      "customer_id": "CUST-645",
+      "items": [
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 2,
+          "unit_price": 573.036007943129
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 3,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 3,
+          "unit_price": 153.88485567443436
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163748,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-d0ffe1f5",
+      "customer_id": "CUST-431",
+      "items": [
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 1,
+          "unit_price": 102.06215326614333
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.1637518,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a8610e71",
+      "customer_id": "CUST-694",
+      "items": [
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 3,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 2,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 2,
+          "unit_price": 355.0891919653233
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163755,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-ef894422",
+      "customer_id": "CUST-84",
+      "items": [
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 1,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 1,
+          "unit_price": 177.0013143431918
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 3,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 2,
+          "unit_price": 568.7350340625878
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163759,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4a2351d7",
+      "customer_id": "CUST-163",
+      "items": [
+        {
+          "sku_id": "SKU-1025",
+          "quantity": 2,
+          "unit_price": 573.036007943129
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 1,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 1,
+          "unit_price": 162.63942969554162
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163763,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7e710987",
+      "customer_id": "CUST-266",
+      "items": [
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 1,
+          "unit_price": 436.23139874185324
+        },
+        {
+          "sku_id": "SKU-1000",
+          "quantity": 2,
+          "unit_price": 103.18005869702277
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 3,
+          "unit_price": 494.64819106322665
+        },
+        {
+          "sku_id": "SKU-1048",
+          "quantity": 1,
+          "unit_price": 399.80736533030455
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 1,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163766,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6a52a4e0",
+      "customer_id": "CUST-896",
+      "items": [
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 1,
+          "unit_price": 232.25210310441906
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.1637702,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-f01da0a0",
+      "customer_id": "CUST-934",
+      "items": [
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 1,
+          "unit_price": 138.11319799391103
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163774,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-d43bb859",
+      "customer_id": "CUST-293",
+      "items": [
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 2,
+          "unit_price": 58.23813629547786
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163778,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-0c7899b1",
+      "customer_id": "CUST-824",
+      "items": [
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 1,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1020",
+          "quantity": 2,
+          "unit_price": 439.1013456452469
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163782,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a0bd5dfd",
+      "customer_id": "CUST-461",
+      "items": [
+        {
+          "sku_id": "SKU-1040",
+          "quantity": 3,
+          "unit_price": 460.68152750777233
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 3,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 3,
+          "unit_price": 505.54917976656577
+        },
+        {
+          "sku_id": "SKU-1026",
+          "quantity": 3,
+          "unit_price": 436.23139874185324
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163785,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-18f32269",
+      "customer_id": "CUST-15",
+      "items": [
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 2,
+          "unit_price": 501.0435496466735
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 2,
+          "unit_price": 568.7350340625878
+        },
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 3,
+          "unit_price": 592.9548635078506
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163788,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-355bb9c8",
+      "customer_id": "CUST-850",
+      "items": [
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 3,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 3,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 3,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 2,
+          "unit_price": 494.64819106322665
+        },
+        {
+          "sku_id": "SKU-1038",
+          "quantity": 1,
+          "unit_price": 340.51670320122867
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163792,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-292c7618",
+      "customer_id": "CUST-804",
+      "items": [
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 1,
+          "unit_price": 479.0449940794856
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163795,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-9023364f",
+      "customer_id": "CUST-225",
+      "items": [
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 3,
+          "unit_price": 73.87014957825991
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163799,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c926ddb3",
+      "customer_id": "CUST-558",
+      "items": [
+        {
+          "sku_id": "SKU-1049",
+          "quantity": 2,
+          "unit_price": 539.3248836218996
+        },
+        {
+          "sku_id": "SKU-1008",
+          "quantity": 2,
+          "unit_price": 263.3911658519481
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.1638012,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-823fb2fa",
+      "customer_id": "CUST-448",
+      "items": [
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 1,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1007",
+          "quantity": 3,
+          "unit_price": 199.56158793450743
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163805,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a1dd1c17",
+      "customer_id": "CUST-456",
+      "items": [
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 3,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 3,
+          "unit_price": 56.29900266946785
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 2,
+          "unit_price": 219.99592250728267
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163807,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c76e3ef0",
+      "customer_id": "CUST-255",
+      "items": [
+        {
+          "sku_id": "SKU-1002",
+          "quantity": 2,
+          "unit_price": 480.2005039251384
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 3,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T01:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920004.163809,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-8",
+      "vibration": 0.1526747329815436,
+      "battery": 76
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232203,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-3d983424",
+      "customer_id": "CUST-632",
+      "items": [
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 1,
+          "unit_price": 73.87014957825991
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.2323241,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-1f0b8c9d",
+      "customer_id": "CUST-923",
+      "items": [
+        {
+          "sku_id": "SKU-1024",
+          "quantity": 1,
+          "unit_price": 232.25210310441906
+        },
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 3,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 1,
+          "unit_price": 178.51833611770516
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 1,
+          "unit_price": 312.83551372573686
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.23233,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-919d1e82",
+      "customer_id": "CUST-950",
+      "items": [
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 1,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 2,
+          "unit_price": 219.99592250728267
+        },
+        {
+          "sku_id": "SKU-1017",
+          "quantity": 3,
+          "unit_price": 138.11319799391103
+        },
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 1,
+          "unit_price": 312.83551372573686
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 3,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.2323341,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c81cbeb6",
+      "customer_id": "CUST-641",
+      "items": [
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 2,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1027",
+          "quantity": 2,
+          "unit_price": 479.0449940794856
+        },
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 2,
+          "unit_price": 84.18952908915351
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232338,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-92316e6a",
+      "customer_id": "CUST-358",
+      "items": [
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 2,
+          "unit_price": 189.9794221282218
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 1,
+          "unit_price": 73.87014957825991
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232342,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-212e7ab6",
+      "customer_id": "CUST-398",
+      "items": [
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 1,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1010",
+          "quantity": 1,
+          "unit_price": 310.9662559444954
+        },
+        {
+          "sku_id": "SKU-1016",
+          "quantity": 3,
+          "unit_price": 377.23232188580783
+        },
+        {
+          "sku_id": "SKU-1012",
+          "quantity": 1,
+          "unit_price": 332.59721156586744
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232345,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-d250b950",
+      "customer_id": "CUST-100",
+      "items": [
+        {
+          "sku_id": "SKU-1005",
+          "quantity": 1,
+          "unit_price": 219.99592250728267
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232349,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-935ec380",
+      "customer_id": "CUST-364",
+      "items": [
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 1,
+          "unit_price": 312.83551372573686
+        },
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.2323542,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a973ef30",
+      "customer_id": "CUST-59",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 3,
+          "unit_price": 105.41373895354401
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232357,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-c27e6325",
+      "customer_id": "CUST-785",
+      "items": [
+        {
+          "sku_id": "SKU-1039",
+          "quantity": 2,
+          "unit_price": 56.29900266946785
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232361,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-b570e17e",
+      "customer_id": "CUST-31",
+      "items": [
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 3,
+          "unit_price": 79.18166071817537
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 2,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 2,
+          "unit_price": 505.54917976656577
+        },
+        {
+          "sku_id": "SKU-1003",
+          "quantity": 3,
+          "unit_price": 216.88735728863804
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.2323651,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-3dfbd259",
+      "customer_id": "CUST-644",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 2,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 1,
+          "unit_price": 178.51833611770516
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232369,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-26ad61f9",
+      "customer_id": "CUST-571",
+      "items": [
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 1,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1028",
+          "quantity": 3,
+          "unit_price": 312.83551372573686
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232373,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-dd3609b0",
+      "customer_id": "CUST-519",
+      "items": [
+        {
+          "sku_id": "SKU-1032",
+          "quantity": 1,
+          "unit_price": 592.9548635078506
+        },
+        {
+          "sku_id": "SKU-1015",
+          "quantity": 2,
+          "unit_price": 153.88485567443436
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 3,
+          "unit_price": 58.23813629547786
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232376,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a0ed1fbe",
+      "customer_id": "CUST-560",
+      "items": [
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 2,
+          "unit_price": 73.87014957825991
+        },
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 1,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1018",
+          "quantity": 3,
+          "unit_price": 79.18166071817537
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.23238,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-82e78598",
+      "customer_id": "CUST-666",
+      "items": [
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 2,
+          "unit_price": 598.1891219736519
+        },
+        {
+          "sku_id": "SKU-1047",
+          "quantity": 2,
+          "unit_price": 58.23813629547786
+        },
+        {
+          "sku_id": "SKU-1021",
+          "quantity": 1,
+          "unit_price": 426.4230860212197
+        },
+        {
+          "sku_id": "SKU-1040",
+          "quantity": 1,
+          "unit_price": 460.68152750777233
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232383,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-a46b6965",
+      "customer_id": "CUST-83",
+      "items": [
+        {
+          "sku_id": "SKU-1007",
+          "quantity": 2,
+          "unit_price": 199.56158793450743
+        },
+        {
+          "sku_id": "SKU-1014",
+          "quantity": 1,
+          "unit_price": 598.1891219736519
+        },
+        {
+          "sku_id": "SKU-1030",
+          "quantity": 2,
+          "unit_price": 178.51833611770516
+        },
+        {
+          "sku_id": "SKU-1044",
+          "quantity": 1,
+          "unit_price": 162.63942969554162
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232387,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-4e3a2f2d",
+      "customer_id": "CUST-573",
+      "items": [
+        {
+          "sku_id": "SKU-1043",
+          "quantity": 1,
+          "unit_price": 533.6327510598123
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 2,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1034",
+          "quantity": 3,
+          "unit_price": 169.02127129280356
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 2,
+          "unit_price": 505.54917976656577
+        },
+        {
+          "sku_id": "SKU-1020",
+          "quantity": 3,
+          "unit_price": 439.1013456452469
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.23239,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-7e1db693",
+      "customer_id": "CUST-240",
+      "items": [
+        {
+          "sku_id": "SKU-1038",
+          "quantity": 3,
+          "unit_price": 340.51670320122867
+        },
+        {
+          "sku_id": "SKU-1035",
+          "quantity": 1,
+          "unit_price": 84.18952908915351
+        },
+        {
+          "sku_id": "SKU-1006",
+          "quantity": 2,
+          "unit_price": 73.87014957825991
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232394,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-62286def",
+      "customer_id": "CUST-194",
+      "items": [
+        {
+          "sku_id": "SKU-1046",
+          "quantity": 1,
+          "unit_price": 189.9794221282218
+        },
+        {
+          "sku_id": "SKU-1029",
+          "quantity": 2,
+          "unit_price": 355.0891919653233
+        },
+        {
+          "sku_id": "SKU-1013",
+          "quantity": 3,
+          "unit_price": 173.54668582576662
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232398,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-6e795b54",
+      "customer_id": "CUST-748",
+      "items": [
+        {
+          "sku_id": "SKU-1033",
+          "quantity": 2,
+          "unit_price": 267.9246571042528
+        },
+        {
+          "sku_id": "SKU-1001",
+          "quantity": 3,
+          "unit_price": 501.0435496466735
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.2324018,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-f73b03d8",
+      "customer_id": "CUST-803",
+      "items": [
+        {
+          "sku_id": "SKU-1022",
+          "quantity": 2,
+          "unit_price": 347.600889329271
+        },
+        {
+          "sku_id": "SKU-1045",
+          "quantity": 3,
+          "unit_price": 505.54917976656577
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232406,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-5602aa36",
+      "customer_id": "CUST-473",
+      "items": [
+        {
+          "sku_id": "SKU-1019",
+          "quantity": 3,
+          "unit_price": 105.41373895354401
+        },
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 1,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1009",
+          "quantity": 1,
+          "unit_price": 227.46384294732516
+        },
+        {
+          "sku_id": "SKU-1011",
+          "quantity": 3,
+          "unit_price": 102.06215326614333
+        },
+        {
+          "sku_id": "SKU-1023",
+          "quantity": 3,
+          "unit_price": 568.7350340625878
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232426,
+    "event_type": "order_placed",
+    "payload": {
+      "id": "ORD-61b3badb",
+      "customer_id": "CUST-637",
+      "items": [
+        {
+          "sku_id": "SKU-1036",
+          "quantity": 1,
+          "unit_price": 532.9692897717907
+        },
+        {
+          "sku_id": "SKU-1037",
+          "quantity": 3,
+          "unit_price": 494.64819106322665
+        },
+        {
+          "sku_id": "SKU-1004",
+          "quantity": 3,
+          "unit_price": 177.0013143431918
+        }
+      ],
+      "status": "pending",
+      "created_at": "2026-05-09T02:20:50.571341",
+      "priority": 0,
+      "estimated_delivery": null
+    },
+    "source": "SIM_ENGINE_LIVE"
+  },
+  {
+    "timestamp": 1773920006.232428,
+    "event_type": "EQUIPMENT_TELEMETRY",
+    "payload": {
+      "equipment_id": "AGV-5",
+      "vibration": 0.2808102427099178,
+      "battery": 50
+    },
+    "source": "SIM_ENGINE_LIVE"
+  }
+]

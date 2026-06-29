@@ -1,0 +1,40 @@
+[project]
+name = "warehouse-intelligence-platform"
+version = "0.1.0"
+description = "A production-grade, AI-first Warehouse Intelligence Platform"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn[standard]",
+    "pydantic[email]>=2.0.0",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "redis",
+    "confluent-kafka",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "python-multipart",
+    "httpx",
+    "torch>=2.0.0",
+    "torchvision",
+    "torchaudio",
+    "pytorch-forecasting",
+    "stable-baselines3>=2.0.0",
+    "ultralytics",
+    "transformers",
+    "faiss-cpu",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "mlflow",
+    "prometheus-client",
+]
+
+[tool.setuptools]
+packages = ["shared", "engines", "api", "simulation", "mlops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
